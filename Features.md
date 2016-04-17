@@ -1,2 +1,16 @@
 # Features
-Here you will find documentation of all features currently in 6Engine, and some planned features in new releases.
+## Buttons:
+### Rectangular buttons:
+Rectangular buttons are initialized by providing an X position, a Y position, a Width value, a Height value, and a Color value. Color uses RGB. You may also provide an image file if you wish:
+```
+//For buttons that use color:
+RectButton rectButton1 = new RectButton(X, Y, W, H, color(R, G, B));
+//For buttons that use an image:
+RectButton rectButton2 = new RectButton(X, Y, W, H, sampleImage);
+```
+You can also add outlines to buttons (supported in 6Engine 1.0003E onwards):
+
+```
+rectButton1.setOutline(outline color, outline weight);
+//Outline weight is measured in pixels.
+```
