@@ -24,3 +24,4 @@ Text on buttons:
 ```
 rectButton1.setText(text string, text size (in pixels), text color);
 ```
+###Elliptical Buttons
