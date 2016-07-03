@@ -1,7 +1,7 @@
 # Features
 ## Buttons:
 ### Rectangular buttons:
-Rectangular buttons are initialized by providing an X position, a Y position, a Width value, a Height value, and a Color value; Color uses the RGB format. You may also provide an image file if you wish.
+Rectangular buttons are initialized by providing an X position, a Y position, a Width value, a Height value, and a Color value or Image file; Color uses the RGB format, while the Image value can use any image format supported by Processing 3.x.
 
 For buttons that use color:
 ```
